@@ -4,7 +4,7 @@ The Simulation/Axiom site for nextxus.space — "Where the Mind Lives On": the R
 
 ## Live
 
-https://keywebco.github.io/nextxus-staging/
+https://next-xus.net/nextxus-staging/
 
 ## What's here
 
@@ -16,4 +16,4 @@ https://keywebco.github.io/nextxus-staging/
 - `tests/` — tests
 - `SOURCES.md` — backup provenance: full-source readable archive, ZIP archive, and Google Drive backup (2026-08-25); the JS bundle is a compiled React build artifact preserved in the zip
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).

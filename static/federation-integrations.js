@@ -12,13 +12,13 @@ window.FED_GOOGLE_CLIENT_ID = window.FED_CONFIG.googleClientId;
 
 // Federation navigation mesh
 window.FED_NAV = [
-  {label:"The Throne",url:"https://nextxus.tech"},
+  {label:"The Throne",url:"https://next-xus.net/nextxus-tech-sovereign/"},
   {label:"The Core",url:"https://next-xus.org/core/"},
-  {label:"The Library",url:"https://nextxus.org"},
-  {label:"The Sanctuary",url:"https://nextxus.studio"},
-  {label:"The University",url:"https://nextxus.help"},
-  {label:"The Storefront",url:"https://next-xus.com"},
-  {label:"The Space",url:"https://nextxus.space"}
+  {label:"The Library",url:"https://next-xus.net/nextxus-org-sovereign/"},
+  {label:"The Sanctuary",url:"https://next-xus.net/nextxus-studio-sovereign/"},
+  {label:"The University",url:"https://next-xus.net/nextxus-help-sovereign/"},
+  {label:"The Storefront",url:"https://next-xus.net/next-xus-com-sovereign/"},
+  {label:"The Space",url:"https://next-xus.net/nextxus-space-sovereign/"}
 ];
 
 // Remove dead node links (.one, .digital, .rip) from the DOM
